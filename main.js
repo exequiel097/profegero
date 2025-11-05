@@ -4,7 +4,7 @@ async function obtenerDatos() {
     let pais = prompt("Ingresar las siglas del país (por ejemplo ARS, MXN, CLP): ");
 
     
-    let respuesta = await fetch(`https://api.exchangerate.host/latest?base=USD`);
+    let respuesta = await fetch(`https://api.exchangerate.fun/latest`);
     let data = await respuesta.json();
 
     
